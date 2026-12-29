@@ -1,38 +1,31 @@
 # blacklotus5.github.io
 
-Personal portfolio website for **Archit Singh Chauhan**, B.Tech Electronics and Communication Engineering student at Gati Shakti Vishwavidyalaya, Vadodara.
+This is the repository for my personal portfolio website, hosted on GitHub Pages at https://blacklotus5.github.io.
 
-Live site: https://blacklotus5.github.io
+The site is built as plain static HTML, CSS, and JavaScript. A `.nojekyll` file is included so GitHub Pages serves the files directly without a build step.
 
-## Overview
+## What It Includes
 
-Built as a lightweight static site (HTML5, CSS3, vanilla JavaScript) with `.nojekyll` enabled for direct, zero-build deployment on GitHub Pages.
-
-- **Responsive layout** with desktop and mobile navigation
-- **Dark and light themes** with `localStorage` persistence
-- **Interactive project filtering** across Embedded & Hardware, Signal & Comms, Control & Robotics, HDL & Architecture, and ML & Software
-- **Accessible semantics** including skip link, ARIA attributes, and keyboard-friendly controls
-- **Zero emojis and zero external build dependencies**
+- Responsive layout with separate desktop and mobile navigation
+- Light and dark themes saved in `localStorage`
+- Project category filters for Embedded and Hardware, Signal and Comms, Control and Robotics, HDL and Architecture, and ML and Software
+- Keyboard-friendly navigation with a skip link and basic ARIA attributes
 
 ## Structure
 
-```text
-.
-├── .nojekyll               # Serves site directly on GitHub Pages
-├── index.html              # Portfolio markup and content
-├── assets/
-│   ├── css/
-│   │   └── styles.css      # Design tokens, responsive grid, light/dark themes
-│   └── js/
-│       └── main.js         # Theme switcher, mobile menu, category filter
-├── LICENSE
-└── README.md
-```
+- `.nojekyll` - Tells GitHub Pages to serve the static files as they are.
+- `index.html` - Page markup and portfolio content.
+- `assets/css/styles.css` - Layout grid, styling variables, and light/dark themes.
+- `assets/js/main.js` - Theme toggle, mobile menu handling, and category filtering.
+- `LICENSE` - Repository license.
+- `README.md` - This file.
 
 ## Local Preview
+
+From this folder, start a simple HTTP server:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000` in your browser.
+Then open `http://localhost:8000` in a browser.
